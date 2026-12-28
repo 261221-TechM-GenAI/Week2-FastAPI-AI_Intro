@@ -1,3 +1,16 @@
+""" Your coding challenge expects you to write and call a function, but it DOESN'T tell you to use the input() function
+you'll call input() and the test cases will pass in the input for you.
+
+
+def main():
+    ____ = input()
+
+    [other logic here]
+
+main()
+
+"""
+
 # What is the FizzBuzz sequence from 1 to N
 
 """
